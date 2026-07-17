@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.js": "/static/js/main.f447816a.js",
+    "static/media/dr_mena.png": "/static/media/dr_mena.5ec979390c34d5d43b62.png",
+    "static/media/dr_2.jpeg": "/static/media/dr_2.036678d76c1f8e71edd6.jpeg",
+    "static/media/clinic_img.jpeg": "/static/media/clinic_img.2c6b8e9c8ca66d829e19.jpeg",
+    "static/media/OIP.webp": "/static/media/OIP.121ff96aed90ac8a4ea7.webp",
+    "index.html": "/index.html",
+    "main.f447816a.js.map": "/static/js/main.f447816a.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.f447816a.js"
+  ]
+}
